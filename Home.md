@@ -19,7 +19,7 @@
                   end
                 endmodule
 
-         in sun.do file:
+         in run.do file:
              
              vlog tb.v
              vsim tb +seed+191872
@@ -40,8 +40,40 @@
                   end
                 endmodule
 
-         in sun.do file:
+         in run.do file:
              
              vlog tb.v
              vsim -sv_seed 191872 tb
              run -all
+
+
+- Advantage of SV over Verilog:
+     
+    assume an example in Verilog,
+           
+             module top;
+             integer A[3:0], b[4:0], c,d;
+             integer s,i,j;
+             initial begin
+                 c = 10;
+                 d = 12;
+                 for(i = 0; i<4; i=i+1)
+                      if(s == A[i]) match_flag = 1;
+                 for(j = 0; j<5; j=j+1)
+                      if(s == B[j]) match_flag = 1;
+                 if(s == c or s == d) matching_flag = 1;
+             end
+
+     similarly in SystemVerilog
+                
+            initial begin
+                if( a inside {A,B,c,d})
+                    flag_match = 1;
+       
+       - As in the above example, the line code decreased, and more constructs in SystemVerilog made working on the project easier.
+       - spending a lot of time on testcase development 
+       - less time on the testbench development
+       - Sv and UVM will help us with this
+
+
+
