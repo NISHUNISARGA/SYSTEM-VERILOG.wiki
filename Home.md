@@ -1,7 +1,11 @@
-- in SystemVerilog 
+- in SystemVerilog,
+
   - in the run time:  vsim top
+
             - if we use the + means its a user define argument(through $values$plusargs)
+
         ex:
+
                module tb;
                integer a[3:0];
                integer seed,i;
@@ -15,14 +19,17 @@
                   end
                 endmodule
 
-         in sun.do file
+         in sun.do file:
              
              vlog tb.v
              vsim tb +seed+191872
              run -all
 
+
             - if we use the - means it automatically reads from the tool(-sv_seed 12336)
+
          ex:
+
                module tb;
                integer a[3:0];
                
@@ -33,7 +40,7 @@
                   end
                 endmodule
 
-         in sun.do file
+         in sun.do file:
              
              vlog tb.v
              vsim -sv_seed 191872 tb
