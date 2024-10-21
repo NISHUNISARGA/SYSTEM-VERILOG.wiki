@@ -70,10 +70,10 @@
                 if( a inside {A,B,c,d})
                     flag_match = 1;
        
-       - As in the above example, the line code decreased, and more constructs in SystemVerilog made working on the project easier.
-       - spending a lot of time on testcase development 
-       - less time on the testbench development
-       - Sv and UVM will help us with this
+     - As in the above example, the line code decreased, and more constructs in SystemVerilog made working on the project easier.
+     - spending a lot of time on testcase development.
+     - less time on the testbench development.6rc
+     - Sv and UVM will help us with this.
 
 
 
