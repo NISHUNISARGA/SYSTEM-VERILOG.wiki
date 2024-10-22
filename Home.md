@@ -75,5 +75,6 @@
      - less time on the testbench development.6rc
      - Sv and UVM will help us with this.
 
-
+---
+- Verilog only support static datatypes
 
