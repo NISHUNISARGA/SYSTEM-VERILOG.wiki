@@ -4,7 +4,7 @@
 
             - if we use the + means its a user define argument(through $values$plusargs)
 
-        ex:
+        Ex:
 
                module tb;
                integer a[3:0];
@@ -76,5 +76,16 @@
      - Sv and UVM will help us with this.
 
 ---
-- Verilog only support static datatypes
+- Verilog only supports static datatypes
+
+---
+
+## SEMAPHORE
+ 
+ - semaphore is like an arbitrator, when resources are less than the people who going to use that time semaphore makes sure that all the users are utilizing resources one by one.
+ - semaphore creates the key, if any users come for utilization of resources let a user_1, semaphore provides the key to that user_1(consider semaphore has only 1 key) for resource utilization, now another user will come let's say user_2 who wants to utilize the resource but at this time semaphore is already given the key to user_1 now user_2 has to wait till the user_1 returns the key then only user_2 will be able to utilize the resource.
+ -  we can have multiple keys and multiple resources but the key should be less than or equal to the resources available.
+
+
+
 
